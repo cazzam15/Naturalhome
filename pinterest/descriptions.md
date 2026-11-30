@@ -25,6 +25,6 @@ For dogs with dry, itchy or reactive skin. Colloidal oatmeal, bicarbonate of sod
 ## Natural Dog Ear Cleaner → Natural Pet Care board
 **Image:** pin-ear-cleaner.png
 **Link:** https://thenaturalhome.co.uk/recipes/pet-care-ear-cleaner.html?utm_source=Pinterest&utm_medium=organic
-**Title:** Natural Dog Ear Cleaner: Two Ingredients
+**Title:** Natural Dog Ear Cleaner: Routine Weekly Clean
 
-Two ingredients, no harsh chemicals. Apple cider vinegar and witch hazel gently lift wax and keep odour down, keeping ears healthy between vet visits. About £2 makes a bottle that lasts months. Free recipe at thenaturalhome.co.uk
+Warm water and organic apple cider vinegar at a 1:3 dilution, wiped on the outer ear with a cotton ball once a week. For healthy ears only: the recipe lists the signs that mean a vet visit instead. Free recipe at thenaturalhome.co.uk
