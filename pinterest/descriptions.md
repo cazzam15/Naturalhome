@@ -9,16 +9,16 @@ Each pin links to its recipe page with `?utm_source=Pinterest&utm_medium=organic
 **Link:** https://thenaturalhome.co.uk/recipes/natural-beauty-lip-balm.html?utm_source=Pinterest&utm_medium=organic
 **Title:** Four-Ingredient Lip Balm: Natural Recipe
 
-Four ingredients, ten minutes, six little tins. Beeswax, shea butter, sweet almond oil and a touch of honey make a lip balm that actually nourishes, with no petroleum, no mystery ingredients, and a fraction of the price of shop-bought. Free recipe at thenaturalhome.co.uk
+Four ingredients and a bain-marie. Beeswax (or vegan candelilla wax), shea butter, coconut oil and a teaspoon of castor oil, with optional peppermint. Keeps 6–12 months. Free recipe at thenaturalhome.co.uk
 
 ---
 
 ## Oatmeal Dog Shampoo → Natural Pet Care board
 **Image:** pin-oatmeal-shampoo.png
 **Link:** https://thenaturalhome.co.uk/recipes/pet-care-oatmeal-shampoo.html?utm_source=Pinterest&utm_medium=organic
-**Title:** Soothing Oatmeal Dog Shampoo: Natural Recipe
+**Title:** Oatmeal Dog Shampoo for Itchy Skin: Natural Recipe
 
-Gentle enough for itchy, sensitive skin. Colloidal oats calm irritation, castile soap cleans without stripping, and a little lavender leaves your dog smelling calm rather than perfumed. Soap-free, plant-based, about £3 a bottle. Free recipe at thenaturalhome.co.uk
+For dogs with dry, itchy or reactive skin. Colloidal oatmeal, bicarbonate of soda, warm water and castile soap, with no essential oils. Make a small batch: it keeps a week in the fridge. Free recipe at thenaturalhome.co.uk
 
 ---
 
