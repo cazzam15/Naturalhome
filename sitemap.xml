@@ -4,7 +4,7 @@
   <!-- Homepage -->
   <url>
     <loc>https://thenaturalhome.co.uk/</loc>
-    <lastmod>2025-05-31</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -12,7 +12,7 @@
   <!-- Recipes index -->
   <url>
     <loc>https://thenaturalhome.co.uk/recipes/</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -20,7 +20,7 @@
   <!-- Recommended products page -->
   <url>
     <loc>https://thenaturalhome.co.uk/products.html</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -36,21 +36,21 @@
   <!-- Recipe pages — Pet Care -->
   <url>
     <loc>https://thenaturalhome.co.uk/recipes/pet-care-paw-balm.html</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://thenaturalhome.co.uk/recipes/pet-care-oatmeal-shampoo.html</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://thenaturalhome.co.uk/recipes/pet-care-ear-cleaner.html</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -58,14 +58,14 @@
   <!-- Recipe pages — Natural Beauty -->
   <url>
     <loc>https://thenaturalhome.co.uk/recipes/natural-beauty-lip-balm.html</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://thenaturalhome.co.uk/recipes/natural-beauty-face-oil.html</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
