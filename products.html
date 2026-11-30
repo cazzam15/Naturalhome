@@ -34,6 +34,10 @@
   .product-card .view-link { margin-top: auto; padding-top: 10px; font-family: var(--sans); font-size: 13px; color: var(--rust); }
   .product-card:hover .view-link .arrow { margin-left: 4px; }
   .product-card .arrow { transition: margin .25s; display: inline-block; }
+  .product-card.has-recipe h3 a { color: inherit; text-decoration: none; }
+  .product-card .recipe-link { font-family: var(--sans); font-size: 13px; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+  .product-card.has-recipe .view-link { text-decoration: none; }
+  .product-card.has-recipe:hover .view-link .arrow { margin-left: 4px; }
   .pdf-note { text-align: center; padding: 24px 32px 72px; font-family: var(--sans); font-size: 14px; color: var(--ink-soft); }
   .pdf-note a { color: var(--rust); }
 </style>
@@ -95,11 +99,12 @@
         <div class="used-in">Used in: Green Clean · Beauty</div>
         <span class="view-link">View on Amazon UK <span class="arrow">→</span></span>
       </a>
-      <a href="https://www.amazon.co.uk/s?k=dr+bronners+unscented+castile+soap+240ml&amp;tag=thenaturalhome-21" class="product-card" target="_blank" rel="noopener sponsored">
-        <h3>Dr. Bronner&#x27;s Unscented Pure-Castile Soap 240 ml</h3>
+      <div class="product-card has-recipe">
+        <h3><a href="https://www.amazon.co.uk/s?k=dr+bronners+unscented+castile+soap+240ml&amp;tag=thenaturalhome-21" target="_blank" rel="noopener sponsored">Dr. Bronner&#x27;s Unscented Pure-Castile Soap 240 ml</a></h3>
         <div class="used-in">Used in: Pet Care</div>
-        <span class="view-link">View on Amazon UK <span class="arrow">→</span></span>
-      </a>
+        <a class="recipe-link" href="recipes/pet-care-oatmeal-shampoo.html">Recipe: Oatmeal Dog Shampoo</a>
+        <a class="view-link" href="https://www.amazon.co.uk/s?k=dr+bronners+unscented+castile+soap+240ml&amp;tag=thenaturalhome-21" target="_blank" rel="noopener sponsored">View on Amazon UK <span class="arrow">→</span></a>
+      </div>
       <a href="https://www.amazon.co.uk/s?k=dri-pak+borax+substitute+500g&amp;tag=thenaturalhome-21" class="product-card" target="_blank" rel="noopener sponsored">
         <h3>Dri-Pak Borax Substitute 500 g</h3>
         <div class="used-in">Used in: Green Clean</div>
@@ -153,11 +158,12 @@
         <div class="used-in">Used in: Beauty</div>
         <span class="view-link">View on Amazon UK <span class="arrow">→</span></span>
       </a>
-      <a href="https://www.amazon.co.uk/s?k=colloidal+oatmeal+500g+cosmetic+grade&amp;tag=thenaturalhome-21" class="product-card" target="_blank" rel="noopener sponsored">
-        <h3>Colloidal Oatmeal 500 g — Cosmetic Grade</h3>
+      <div class="product-card has-recipe">
+        <h3><a href="https://www.amazon.co.uk/s?k=colloidal+oatmeal+500g+cosmetic+grade&amp;tag=thenaturalhome-21" target="_blank" rel="noopener sponsored">Colloidal Oatmeal 500 g — Cosmetic Grade</a></h3>
         <div class="used-in">Used in: Pet Care</div>
-        <span class="view-link">View on Amazon UK <span class="arrow">→</span></span>
-      </a>
+        <a class="recipe-link" href="recipes/pet-care-oatmeal-shampoo.html">Recipe: Oatmeal Dog Shampoo</a>
+        <a class="view-link" href="https://www.amazon.co.uk/s?k=colloidal+oatmeal+500g+cosmetic+grade&amp;tag=thenaturalhome-21" target="_blank" rel="noopener sponsored">View on Amazon UK <span class="arrow">→</span></a>
+      </div>
       <a href="https://www.amazon.co.uk/s?k=epsom+salts+5kg+bulk+bag&amp;tag=thenaturalhome-21" class="product-card" target="_blank" rel="noopener sponsored">
         <h3>Epsom Salts 5 kg Bulk Bag</h3>
         <div class="used-in">Used in: Beauty · Pet Care</div>
@@ -183,11 +189,12 @@
         <div class="used-in">Used in: Beauty · Herbal · Pet Care</div>
         <span class="view-link">View on Amazon UK <span class="arrow">→</span></span>
       </a>
-      <a href="https://www.amazon.co.uk/s?k=organic+beeswax+pellets+200g&amp;tag=thenaturalhome-21" class="product-card" target="_blank" rel="noopener sponsored">
-        <h3>Organic Beeswax Pellets 200 g</h3>
+      <div class="product-card has-recipe">
+        <h3><a href="https://www.amazon.co.uk/s?k=organic+beeswax+pellets+200g&amp;tag=thenaturalhome-21" target="_blank" rel="noopener sponsored">Organic Beeswax Pellets 200 g</a></h3>
         <div class="used-in">Used in: Beauty · Herbal · Pet Care</div>
-        <span class="view-link">View on Amazon UK <span class="arrow">→</span></span>
-      </a>
+        <a class="recipe-link" href="recipes/natural-beauty-lip-balm.html">Recipe: Four-Ingredient Lip Balm</a>
+        <a class="view-link" href="https://www.amazon.co.uk/s?k=organic+beeswax+pellets+200g&amp;tag=thenaturalhome-21" target="_blank" rel="noopener sponsored">View on Amazon UK <span class="arrow">→</span></a>
+      </div>
       <a href="https://www.amazon.co.uk/s?k=pure+rose+water+200ml+food+grade&amp;tag=thenaturalhome-21" class="product-card" target="_blank" rel="noopener sponsored">
         <h3>Pure Rose Water 200 ml — Food Grade</h3>
         <div class="used-in">Used in: Beauty</div>
@@ -203,11 +210,12 @@
         <div class="used-in">Used in: Beauty · Herbal</div>
         <span class="view-link">View on Amazon UK <span class="arrow">→</span></span>
       </a>
-      <a href="https://www.amazon.co.uk/s?k=raw+unrefined+shea+butter+500g&amp;tag=thenaturalhome-21" class="product-card" target="_blank" rel="noopener sponsored">
-        <h3>Raw Unrefined Shea Butter 500 g</h3>
+      <div class="product-card has-recipe">
+        <h3><a href="https://www.amazon.co.uk/s?k=raw+unrefined+shea+butter+500g&amp;tag=thenaturalhome-21" target="_blank" rel="noopener sponsored">Raw Unrefined Shea Butter 500 g</a></h3>
         <div class="used-in">Used in: Beauty · Pet Care</div>
-        <span class="view-link">View on Amazon UK <span class="arrow">→</span></span>
-      </a>
+        <a class="recipe-link" href="recipes/natural-beauty-lip-balm.html">Recipe: Four-Ingredient Lip Balm</a>
+        <a class="view-link" href="https://www.amazon.co.uk/s?k=raw+unrefined+shea+butter+500g&amp;tag=thenaturalhome-21" target="_blank" rel="noopener sponsored">View on Amazon UK <span class="arrow">→</span></a>
+      </div>
       <a href="https://www.amazon.co.uk/s?k=witch+hazel+toner+250ml&amp;tag=thenaturalhome-21" class="product-card" target="_blank" rel="noopener sponsored">
         <h3>Witch Hazel Toner 250 ml</h3>
         <div class="used-in">Used in: Green Clean</div>
@@ -261,11 +269,12 @@
         <div class="used-in">Used in: Beauty</div>
         <span class="view-link">View on Amazon UK <span class="arrow">→</span></span>
       </a>
-      <a href="https://www.amazon.co.uk/s?k=sweet+almond+oil+cold+pressed+100ml&amp;tag=thenaturalhome-21" class="product-card" target="_blank" rel="noopener sponsored">
-        <h3>Sweet Almond Oil 100 ml — Cold-Pressed</h3>
+      <div class="product-card has-recipe">
+        <h3><a href="https://www.amazon.co.uk/s?k=sweet+almond+oil+cold+pressed+100ml&amp;tag=thenaturalhome-21" target="_blank" rel="noopener sponsored">Sweet Almond Oil 100 ml — Cold-Pressed</a></h3>
         <div class="used-in">Used in: Beauty</div>
-        <span class="view-link">View on Amazon UK <span class="arrow">→</span></span>
-      </a>
+        <a class="recipe-link" href="recipes/natural-beauty-lip-balm.html">Recipe: Four-Ingredient Lip Balm</a>
+        <a class="view-link" href="https://www.amazon.co.uk/s?k=sweet+almond+oil+cold+pressed+100ml&amp;tag=thenaturalhome-21" target="_blank" rel="noopener sponsored">View on Amazon UK <span class="arrow">→</span></a>
+      </div>
       <a href="https://www.amazon.co.uk/s?k=vitamin+e+oil+30ml+pure&amp;tag=thenaturalhome-21" class="product-card" target="_blank" rel="noopener sponsored">
         <h3>Vitamin E Oil 30 ml</h3>
         <div class="used-in">Used in: Beauty · Pet Care</div>
