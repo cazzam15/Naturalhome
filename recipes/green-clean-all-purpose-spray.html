@@ -4,10 +4,10 @@
 <script defer src="/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Natural All-Purpose Cleaning Spray Recipe (Vinegar) — UK | The Natural Home Collection</title>
+<title>Natural All-Purpose Cleaning Spray Recipe (Vinegar, UK) | The Natural Home Collection</title>
 <meta name="description" content="Free natural all-purpose cleaning spray recipe: water, white vinegar, lemon and tea tree essential oil. Makes 600 ml in two minutes for about 8p. From The Green Clean Handbook.">
 <link rel="canonical" href="https://thenaturalhome.co.uk/recipes/green-clean-all-purpose-spray.html">
-<meta property="og:title" content="Natural All-Purpose Cleaning Spray Recipe (Vinegar) — Free from The Natural Home Collection">
+<meta property="og:title" content="Natural All-Purpose Cleaning Spray Recipe (Vinegar): Free from The Natural Home Collection">
 <meta property="og:description" content="Water, white vinegar and two essential oils. Two minutes to make, about 8p a bottle.">
 <meta property="og:type" content="article">
 <script type="application/ld+json">
@@ -46,7 +46,8 @@
 <nav id="nav">
   <div class="nav-inner">
     <a href="../index.html" class="brand">The Natural <em>Home</em> Collection</a>
-    <div class="nav-links">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <div class="nav-links" id="nav-links">
       <a href="../index.html#story">Story</a>
       <a href="../index.html#collection">The Books</a>
       <a href="index.html">Recipes</a>
@@ -87,7 +88,7 @@
       <li>A <a href="https://www.amazon.co.uk/s?k=amber+glass+spray+bottles+500ml+cleaning&tag=thenaturalhome-21" target="_blank" rel="noopener sponsored">glass spray bottle</a> (or two, for 600 ml)</li>
       <li>A microfibre cloth</li>
     </ul>
-    <p class="aside-disclosure">Ingredient links go to Amazon UK. As an Amazon Associate, C.&nbsp;Morrison earns from qualifying purchases — at no cost to you.</p>
+    <p class="aside-disclosure">Ingredient links go to Amazon UK. As an Amazon Associate, C.&nbsp;Morrison earns from qualifying purchases, at no cost to you.</p>
   </aside>
   <div class="method-col">
     <h2>Method</h2>
@@ -171,7 +172,7 @@
   <div class="footer-inner">
     <div class="footer-mini">
       <span class="footer-brand">The Natural <em>Home</em> Collection</span>
-      <span>© 2025 C. Morrison  ·  <a href="../index.html">Home</a>  ·  <a href="index.html">All recipes</a>  ·  <a href="../products.html">Recommended products</a>  ·  <a href="../privacy.html">Privacy</a>  ·  <a href="../privacy.html#cookies" data-cookie-settings>Cookie settings</a></span>
+      <span>© 2026 C. Morrison  ·  <a href="../index.html">Home</a>  ·  <a href="index.html">All recipes</a>  ·  <a href="../products.html">Recommended products</a>  ·  <a href="../privacy.html">Privacy</a>  ·  <a href="../privacy.html#cookies" data-cookie-settings>Cookie settings</a></span>
     </div>
   </div>
 </footer>
@@ -181,5 +182,6 @@
   const io = new IntersectionObserver((entries) => { entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 </script>
+<script defer src="/nav.js"></script>
 </body>
 </html>

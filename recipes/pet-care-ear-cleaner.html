@@ -72,7 +72,8 @@
 <nav id="nav">
   <div class="nav-inner">
     <a href="../index.html" class="brand">The Natural <em>Home</em> Collection</a>
-    <div class="nav-links">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <div class="nav-links" id="nav-links">
       <a href="../index.html#story">Story</a>
       <a href="../index.html#collection">The Books</a>
       <a href="index.html">Recipes</a>
@@ -243,7 +244,7 @@
   <div class="footer-inner">
     <div class="footer-mini">
       <span class="footer-brand">The Natural <em>Home</em> Collection</span>
-      <span>© 2025 C. Morrison  ·  <a href="../index.html">Home</a>  ·  <a href="index.html">All recipes</a>  ·  <a href="../products.html">Recommended products</a>  ·  <a href="../privacy.html">Privacy</a>  ·  <a href="../privacy.html#cookies" data-cookie-settings>Cookie settings</a></span>
+      <span>© 2026 C. Morrison  ·  <a href="../index.html">Home</a>  ·  <a href="index.html">All recipes</a>  ·  <a href="../products.html">Recommended products</a>  ·  <a href="../privacy.html">Privacy</a>  ·  <a href="../privacy.html#cookies" data-cookie-settings>Cookie settings</a></span>
     </div>
   </div>
 </footer>
@@ -265,5 +266,6 @@
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 </script>
 
+<script defer src="/nav.js"></script>
 </body>
 </html>

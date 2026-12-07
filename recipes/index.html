@@ -4,11 +4,11 @@
 <script defer src="/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Free Recipes — The Natural Home Collection</title>
-<meta name="description" content="Eight free recipes from The Natural Home Collection by C. Morrison — natural cleaning, beauty, kitchen, herbal remedies, and pet care. Tested in a UK home.">
+<title>Free Recipes | The Natural Home Collection</title>
+<meta name="description" content="Eight free recipes from The Natural Home Collection by C. Morrison: natural cleaning, beauty, kitchen, herbal remedies, and pet care. Tested in a UK home.">
 <link rel="canonical" href="https://thenaturalhome.co.uk/recipes/">
-<meta property="og:title" content="Free Recipes — The Natural Home Collection">
-<meta property="og:description" content="Eight free recipes from The Natural Home Collection — natural cleaning, beauty, kitchen, herbal remedies, and pet care.">
+<meta property="og:title" content="Free Recipes | The Natural Home Collection">
+<meta property="og:description" content="Eight free recipes from The Natural Home Collection: natural cleaning, beauty, kitchen, herbal remedies, and pet care.">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,7 +20,8 @@
 <nav id="nav">
   <div class="nav-inner">
     <a href="../index.html" class="brand">The Natural <em>Home</em> Collection</a>
-    <div class="nav-links">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <div class="nav-links" id="nav-links">
       <a href="../index.html#story">Story</a>
       <a href="../index.html#collection">The Books</a>
       <a href="index.html">Recipes</a>
@@ -31,9 +32,9 @@
 </nav>
 
 <section class="recipes-hero">
-  <span class="eyebrow">— Free recipes from the collection —</span>
+  <span class="eyebrow">Free recipes from the collection</span>
   <h1 class="display reveal">A taste of <em>each</em> handbook.</h1>
-  <p class="lead reveal">Eight recipes — from across all five volumes — chosen as the most useful place to start. Tested in a UK kitchen, costed in pounds, written without fluff.</p>
+  <p class="lead reveal">Eight recipes and a dog ear-care guide from across all five volumes, chosen as the most useful place to start. Tested in a UK kitchen, costed in pounds, written without fluff.</p>
 </section>
 
 <div class="recipes-list">
@@ -59,7 +60,7 @@
     <div class="card-cta">Read the recipe</div>
   </a>
 
-  <!-- Volume i — Oven Cleaner -->
+  <!-- Volume i: Oven Cleaner -->
   <a href="green-clean-oven-cleaner.html" class="recipe-card reveal" style="--accent: #6B7F5C; --accent-bg: #E5EBDD;">
     <div class="card-book-tag">Volume i  ·  Green Clean</div>
     <div class="card-illustration">
@@ -82,7 +83,7 @@
     <div class="card-cta">Read the recipe</div>
   </a>
 
-  <!-- Volume ii — Lip Balm -->
+  <!-- Volume ii: Lip Balm -->
   <a href="natural-beauty-lip-balm.html" class="recipe-card reveal" style="--accent: #B9665E; --accent-bg: #F5E0DD;">
     <div class="card-book-tag">Volume ii  ·  Natural Beauty</div>
     <div class="card-illustration">
@@ -101,7 +102,7 @@
     <div class="card-cta">Read the recipe</div>
   </a>
 
-  <!-- Volume ii — Face Oil -->
+  <!-- Volume ii: Face Oil -->
   <a href="natural-beauty-face-oil.html" class="recipe-card reveal" style="--accent: #B9665E; --accent-bg: #F5E0DD;">
     <div class="card-book-tag">Volume ii  ·  Natural Beauty</div>
     <div class="card-illustration">
@@ -116,7 +117,7 @@
       </svg>
     </div>
     <h3>Everyday Face Oil</h3>
-    <p>Three oils, one dropper bottle — rosehip, jojoba and squalane. Replaces your daily moisturiser.</p>
+    <p>Three oils in one dropper bottle: rosehip, jojoba and squalane. Replaces your daily moisturiser.</p>
     <div class="card-cta">Read the recipe</div>
   </a>
 
@@ -163,7 +164,7 @@
     <div class="card-cta">Read the recipe</div>
   </a>
 
-  <!-- Volume v — Paw Balm -->
+  <!-- Volume v: Paw Balm -->
   <a href="pet-care-paw-balm.html" class="recipe-card reveal" style="--accent: #7B4F2E; --accent-bg: #EBDFD0;">
     <div class="card-book-tag">Volume v  ·  Pet Care</div>
     <div class="card-illustration">
@@ -183,7 +184,7 @@
     <div class="card-cta">Read the recipe</div>
   </a>
 
-  <!-- Volume v — Oatmeal Shampoo -->
+  <!-- Volume v: Oatmeal Shampoo -->
   <a href="pet-care-oatmeal-shampoo.html" class="recipe-card reveal" style="--accent: #7B4F2E; --accent-bg: #EBDFD0;">
     <div class="card-book-tag">Volume v  ·  Pet Care</div>
     <div class="card-illustration">
@@ -241,7 +242,7 @@
   <div class="footer-inner">
     <div class="footer-mini">
       <span class="footer-brand">The Natural <em>Home</em> Collection</span>
-      <span>© 2025 C. Morrison  ·  <a href="../index.html">Home</a>  ·  <a href="index.html">All recipes</a>  ·  <a href="https://www.instagram.com/thenaturalhomeuk/" target="_blank" rel="noopener">Instagram</a>  ·  <a href="../products.html">Recommended products</a>  ·  <a href="../privacy.html">Privacy</a>  ·  <a href="../privacy.html#cookies" data-cookie-settings>Cookie settings</a></span>
+      <span>© 2026 C. Morrison  ·  <a href="../index.html">Home</a>  ·  <a href="index.html">All recipes</a>  ·  <a href="https://www.instagram.com/thenaturalhomeuk/" target="_blank" rel="noopener">Instagram</a>  ·  <a href="../products.html">Recommended products</a>  ·  <a href="../privacy.html">Privacy</a>  ·  <a href="../privacy.html#cookies" data-cookie-settings>Cookie settings</a></span>
     </div>
   </div>
 </footer>
@@ -263,5 +264,6 @@
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 </script>
 
+<script defer src="/nav.js"></script>
 </body>
 </html>

@@ -4,7 +4,7 @@
 <script defer src="/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Natural Home Collection — by C. Morrison</title>
+<title>The Natural Home Collection | by C. Morrison</title>
 <meta name="description" content="Five practical handbooks for natural cleaning, beauty, kitchen, herbal remedies, and pet care. By C. Morrison.">
 <link rel="canonical" href="https://thenaturalhome.co.uk/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -140,6 +140,15 @@
   }
   .nav-links a:hover::after { width: 100%; }
   @media (max-width: 720px) { .nav-links { display: none; } }
+  /* Mobile menu (hub #292): the Menu button shows the links below 720px */
+  .nav-toggle { display: none; background: none; border: 1px solid rgba(31,27,22,0.22); border-radius: 999px; padding: 6px 16px; font: inherit; font-size: 13px; letter-spacing: 0.04em; color: var(--ink-soft); cursor: pointer; }
+  .nav-toggle:hover { color: var(--rust); border-color: var(--rust); }
+  @media (max-width: 720px) {
+    .nav-toggle { display: inline-block; }
+    .nav-inner { flex-wrap: wrap; }
+    .nav-links.open { display: flex; flex-direction: column; gap: 16px; width: 100%; padding: 18px 0 6px; }
+    nav:has(.nav-links.open) { background: var(--paper); }
+  }
 
   .hero {
     padding: 200px 40px 120px;
@@ -1022,7 +1031,8 @@
 <nav id="nav">
   <div class="nav-inner">
     <a href="#top" class="brand">The Natural <em>Home</em> Collection</a>
-    <div class="nav-links">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <div class="nav-links" id="nav-links">
       <a href="#story">Story</a>
       <a href="#collection">The Books</a>
       <a href="recipes/">Recipes</a>
@@ -1151,7 +1161,7 @@
       <p>What's been missing is a clear, modern guide to actually using them. So I wrote five, one for each room of the home where the difference matters most. Every recipe has been tested in a real UK kitchen, photographed, and sourced through ingredients you can buy on the high street.</p>
       <p>This is not perfectionism. It's not a movement. It's just a calmer, less wasteful, slightly more beautiful way of doing the things you were going to do anyway.</p>
       <div class="signature">
-        — Caroline Morrison
+        Caroline Morrison
         <span class="signature-meta">Author, The Natural Home Collection</span>
       </div>
     </div>
@@ -1169,7 +1179,7 @@
   <div class="books">
 
     <article class="book reveal" style="--accent: #6B7F5C; --accent-bg: #E5EBDD;">
-      <div class="book-num">— Volume i · New edition —</div>
+      <div class="book-num">Volume i · New edition</div>
       <div class="book-cover">
         <svg viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
           <rect width="200" height="300" fill="#E5EBDD"/>
@@ -1197,7 +1207,7 @@
     </article>
 
     <article class="book reveal" style="--accent: #B9665E; --accent-bg: #F5E0DD;">
-      <div class="book-num">— Volume ii —</div>
+      <div class="book-num">Volume ii</div>
       <div class="book-cover">
         <svg viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
           <rect width="200" height="300" fill="#F5E0DD"/>
@@ -1226,7 +1236,7 @@
     </article>
 
     <article class="book reveal" style="--accent: #2E6B5E; --accent-bg: #D8E8E2;">
-      <div class="book-num">— Volume iii —</div>
+      <div class="book-num">Volume iii</div>
       <div class="book-cover">
         <svg viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
           <rect width="200" height="300" fill="#D8E8E2"/>
@@ -1255,7 +1265,7 @@
     </article>
 
     <article class="book reveal" style="--accent: #B8893C; --accent-bg: #F0E5CC;">
-      <div class="book-num">— Volume iv —</div>
+      <div class="book-num">Volume iv</div>
       <div class="book-cover">
         <img src="images/natural-herbal-remedies-apothecary-cover.jpg" alt="Natural Herbal Remedies at Home by C. Morrison, Apothecary edition cover" width="1600" height="2560" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">
       </div>
@@ -1269,7 +1279,7 @@
     </article>
 
     <article class="book reveal" style="--accent: #7B4F2E; --accent-bg: #EBDFD0;">
-      <div class="book-num">— Volume v —</div>
+      <div class="book-num">Volume v</div>
       <div class="book-cover">
         <svg viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
           <rect width="200" height="300" fill="#EBDFD0"/>
@@ -1299,12 +1309,12 @@
     </article>
 
     <article class="book reveal" style="--accent: #A0492D; --accent-bg: #F5E0D5; background: linear-gradient(135deg, #F5E0D5 0%, #FAF6EF 70%); border: 1px solid #A0492D;">
-      <div class="book-num" style="color:#6E2E1A;">— All five —</div>
+      <div class="book-num" style="color:#6E2E1A;">All five</div>
       <div style="position:relative; aspect-ratio:2/3; display:flex; flex-direction:column; align-items:center; justify-content:center; background: var(--paper); border:1px solid var(--line);">
         <div style="font-family:var(--serif); font-size:14px; letter-spacing:0.3em; color:var(--rust); margin-bottom:24px;">THE COMPLETE</div>
         <div style="font-family:var(--serif); font-size:42px; line-height:0.95; text-align:center; color:var(--ink); margin-bottom:8px; padding:0 16px;">Natural<br><em style="font-style:italic;">Home</em><br>Collection</div>
         <div style="font-family:var(--serif); font-size:13px; font-style:italic; color:var(--ink-mute); margin-top:24px;">All five volumes</div>
-        <div style="position:absolute; bottom:24px; font-family:var(--serif); font-size:11px; letter-spacing:0.24em; color:var(--rust);">— C. MORRISON —</div>
+        <div style="position:absolute; bottom:24px; font-family:var(--serif); font-size:11px; letter-spacing:0.24em; color:var(--rust);">C. MORRISON</div>
       </div>
       <div class="book-meta">
         <span class="pages">All 5 volumes · 157 recipes</span>
@@ -1385,7 +1395,7 @@
         <div class="pdf-page pdf-page-bg-1"></div>
         <div class="pdf-page pdf-page-bg-2"></div>
         <div class="pdf-page pdf-page-front">
-          <div class="pdf-eyebrow">— A Companion Guide —</div>
+          <div class="pdf-eyebrow">A Companion Guide</div>
           <div class="pdf-title-the">The</div>
           <div class="pdf-title-main">RECOMMENDED</div>
           <div class="pdf-title-accent">Products</div>
@@ -1486,7 +1496,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2025 C. Morrison. All rights reserved.  ·  <a href="privacy.html">Privacy</a>  ·  <a href="privacy.html#cookies" data-cookie-settings>Cookie settings</a></span>
+      <span>© 2026 C. Morrison. All rights reserved.  ·  <a href="privacy.html">Privacy</a>  ·  <a href="privacy.html#cookies" data-cookie-settings>Cookie settings</a></span>
       <span>As an Amazon Associate, C. Morrison earns from qualifying purchases.</span>
     </div>
   </div>
@@ -1517,5 +1527,6 @@
   }
 </script>
 <script src="https://groot.mailerlite.com/js/w/webforms.min.js?v83147fa8ce2d95cb73ece7f28b469519" type="text/javascript"></script>
+<script defer src="/nav.js"></script>
 </body>
 </html>
