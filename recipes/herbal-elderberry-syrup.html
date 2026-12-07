@@ -4,10 +4,10 @@
 <script defer src="/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Elderberry Immune Syrup Recipe — UK | The Natural Home Collection</title>
+<title>Elderberry Immune Syrup Recipe (UK) | The Natural Home Collection</title>
 <meta name="description" content="Free elderberry syrup recipe for a traditional winter elderberry syrup. Made with dried elderberries, honey, ginger and cinnamon. Costs about £2. From The Natural Home Collection.">
 <link rel="canonical" href="https://thenaturalhome.co.uk/recipes/herbal-elderberry-syrup.html">
-<meta property="og:title" content="Elderberry Immune Syrup Recipe — Free from The Natural Home Collection">
+<meta property="og:title" content="Elderberry Immune Syrup Recipe: Free from The Natural Home Collection">
 <meta property="og:description" content="A £2 batch, one pan, twenty minutes. A winter's worth of syrup.">
 <meta property="og:type" content="article">
 <script type="application/ld+json">
@@ -49,7 +49,8 @@
 <nav id="nav">
   <div class="nav-inner">
     <a href="../index.html" class="brand">The Natural <em>Home</em> Collection</a>
-    <div class="nav-links">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <div class="nav-links" id="nav-links">
       <a href="../index.html#story">Story</a>
       <a href="../index.html#collection">The Books</a>
       <a href="index.html">Recipes</a>
@@ -93,7 +94,7 @@
       <li>A fine-mesh sieve or <a href="https://www.amazon.co.uk/s?k=muslin+straining+cloth+pack+5&tag=thenaturalhome-21" target="_blank" rel="noopener sponsored">muslin cloth</a></li>
       <li>A sterilised <a href="https://www.amazon.co.uk/s?k=glass+bottle+500ml+swing+top&tag=thenaturalhome-21" target="_blank" rel="noopener sponsored">glass bottle, 500 ml</a></li>
     </ul>
-    <p class="aside-disclosure">Ingredient links go to Amazon UK. As an Amazon Associate, C.&nbsp;Morrison earns from qualifying purchases — at no cost to you.</p>
+    <p class="aside-disclosure">Ingredient links go to Amazon UK. As an Amazon Associate, C.&nbsp;Morrison earns from qualifying purchases, at no cost to you.</p>
   </aside>
   <div class="method-col">
     <h2>Method</h2>
@@ -164,7 +165,7 @@
   <div class="footer-inner">
     <div class="footer-mini">
       <span class="footer-brand">The Natural <em>Home</em> Collection</span>
-      <span>© 2025 C. Morrison  ·  <a href="../index.html">Home</a>  ·  <a href="index.html">All recipes</a>  ·  <a href="../products.html">Recommended products</a>  ·  <a href="../privacy.html">Privacy</a>  ·  <a href="../privacy.html#cookies" data-cookie-settings>Cookie settings</a></span>
+      <span>© 2026 C. Morrison  ·  <a href="../index.html">Home</a>  ·  <a href="index.html">All recipes</a>  ·  <a href="../products.html">Recommended products</a>  ·  <a href="../privacy.html">Privacy</a>  ·  <a href="../privacy.html#cookies" data-cookie-settings>Cookie settings</a></span>
     </div>
   </div>
 </footer>
@@ -174,5 +175,6 @@
   const io = new IntersectionObserver((entries) => { entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 </script>
+<script defer src="/nav.js"></script>
 </body>
 </html>

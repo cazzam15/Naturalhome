@@ -640,3 +640,13 @@ footer {
   color: var(--ink-soft);
   margin: 0;
 }
+
+/* Mobile menu (hub #292): the Menu button shows the links below 720px */
+.nav-toggle { display: none; background: none; border: 1px solid rgba(31,27,22,0.22); border-radius: 999px; padding: 6px 16px; font: inherit; font-size: 13px; letter-spacing: 0.04em; color: var(--ink-soft); cursor: pointer; }
+.nav-toggle:hover { color: var(--rust); border-color: var(--rust); }
+@media (max-width: 720px) {
+  .nav-toggle { display: inline-block; }
+  .nav-inner { flex-wrap: wrap; }
+  .nav-links.open { display: flex; flex-direction: column; gap: 16px; width: 100%; padding: 18px 0 6px; }
+  nav:has(.nav-links.open) { background: var(--paper); }
+}
