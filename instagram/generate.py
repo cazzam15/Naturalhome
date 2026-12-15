@@ -160,7 +160,7 @@ def post_01():
 
     # Stats row
     hline(draw, 620, x0=80, x1=460, fill=(210,200,185), w=1)
-    stats = [("5", "Handbooks"), ("170+", "Recipes"), ("£20", "Full series")]
+    stats = [("5", "Handbooks"), ("157", "Recipes"), ("£19.95", "Full series")]
     sx = 80
     for num, lbl in stats:
         draw.text((sx, 638), num, font=font(LORA_B, 36), fill=RUST)
@@ -319,16 +319,16 @@ def illus_paw(draw, cx_, cy, accent):
 def post_02():
     book_post("02-green-clean.png", "— Volume I —",
               ["The Green", "Clean Handbook"],
-              "Replace every shop-bought spray with 7 ingredients.",
+              "Everyday cleaning from a few cupboard basics.",
               SAGE, (229, 235, 221), illus_spray,
-              [("38", "Recipes"), ("34", "Pages")])
+              [("38", "Recipes")])
 
 def post_03():
     book_post("03-natural-beauty.png", "— Volume II —",
               ["The Natural", "Beauty Handbook"],
-              "Skincare, hair, body & lips — from oils, butters and the kindest plants.",
+              "Skincare, hair, body and lips, from oils, butters and plants.",
               ROSE, (245, 224, 221), illus_flower,
-              [("32", "Recipes"), ("34", "Pages")])
+              [("32", "Recipes")])
 
 def post_04():
     book_post("04-zero-waste.png", "— Volume III —",
@@ -340,9 +340,9 @@ def post_04():
 def post_05():
     book_post("05-herbal-remedies.png", "— Volume IV —",
               ["Natural Herbal", "Remedies at Home"],
-              "Teas, tinctures, syrups & salves. Built from plants on a windowsill.",
+              "Traditional teas, tinctures, syrups and salves to make at home.",
               GOLD, (240, 229, 204), illus_bottle,
-              [("35", "Recipes"), ("40", "Pages")])
+              [("27", "Recipes")])
 
 def post_06():
     book_post("06-pet-care.png", "— Volume V —",
@@ -432,17 +432,17 @@ def post_08():
     recipe_post("08-recipe-lipbalm.png",
                 "Free Recipe · Vol. II  Natural Beauty",
                 "Four-Ingredient Lip Balm",
-                "Ten minutes. Makes six tins. Lasts six months.",
-                ["Beeswax", "Shea butter", "Sweet almond oil", "Raw honey"],
+                "Four ingredients and a bain-marie. Keeps 6 to 12 months.",
+                ["Beeswax", "Shea butter", "Coconut oil", "Castor oil"],
                 ROSE)
 
 def post_09():
     recipe_post("09-recipe-pesto.png",
                 "Free Recipe · Vol. III  Zero-Waste Kitchen",
-                "Carrot Top Pesto",
-                "The leafy bits everyone bins. Free, fast, absurdly good.",
-                ["Carrot tops", "Garlic", "Parmesan", "Olive oil", "Lemon"],
-                TEAL)
+                "Carrot Top & Walnut Pesto",
+                "The leafy bits everyone bins, in 10 minutes. Contains nuts and milk.",
+                ["Carrot tops", "Walnuts", "Parmesan", "Garlic and lemon", "Olive oil and salt"],
+                TEAL, split=2)
 
 def post_10():
     recipe_post("10-recipe-elderberry.png",
