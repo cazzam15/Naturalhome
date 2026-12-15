@@ -62,7 +62,7 @@ Less waste. Less money. Better food.
 
 Your grandmother probably knew most of these.
 
-Natural Herbal Remedies at Home is 27 recipes for teas, tinctures, syrups, salves, and compresses, built from plants you can grow on a windowsill or buy by the gram from any health food shop. Elderberry immune syrup. Lavender sleep balm. Ginger and lemon cold tea. Calendula healing salve.
+Natural Herbal Remedies at Home is 27 recipes for teas, tinctures, syrups, salves, and compresses, built from plants you can grow on a windowsill or buy by the gram from any health food shop. Elderberry and ginger syrup. Lavender sleep balm. Ginger and lemon cold tea. Calendula and lavender salve.
 
 Every remedy is honest about what it can and can't do. No miracle claims.
 
@@ -76,13 +76,13 @@ Every remedy is honest about what it can and can't do. No miracle claims.
 
 Your pets live in the same home. They deserve the same care.
 
-Natural Pet Care at Home is 30 recipes for chemical-free grooming, honest natural flea control, and gentle remedies for dogs and cats. Paw balm for winter grit. Oat shampoo for itchy skin. Chamomile compress for sore eyes. Lavender linen spray for their bedding.
+Natural Pet Care at Home is 30 recipes for gentle home-made grooming and honest natural flea control, with separate guidance for dogs and cats. Paw balm for winter grit. Oatmeal shampoo for dogs.
 
-Every recipe is vet-cautioned. Nothing that could hurt.
+It tells you when to see your vet, and which ingredients to keep away from your pets.
 
 £3.99 on Kindle. Link in bio.
 
-#naturalpetcare #dogcare #catcare #naturaldog #naturalcat #petgrooming #diydog #petcare #dogowner #catowner #naturalpets #chemicalfreepet #pawbalm #petrecipes #ukpetowner
+#naturalpetcare #dogcare #catcare #naturaldog #naturalcat #petgrooming #diydog #petcare #dogowner #catowner #naturalpets #pawbalm #petrecipes #ukpetowner
 
 ---
 
@@ -142,23 +142,24 @@ Full recipe at thenaturalhome.co.uk (link in bio). Free, no sign-up.
 
 ---
 
-## 10 — Recipe: Elderberry Immune Syrup
+## 10 — Recipe: Elderberry & Ginger Winter Syrup
 
-A batch costs about £2. It lasts the winter.
+A traditional winter syrup from Natural Herbal Remedies at Home.
 
-→ 100g dried elderberries
-→ 600ml water
-→ 2 cloves
-→ 1 tsp fresh grated ginger
-→ 3 tbsp raw honey (added off the heat)
+→ 60g dried elderberries
+→ 700ml cold water
+→ 3cm fresh ginger root, sliced
+→ 1 cinnamon stick, 4 cloves
+→ ¼ tsp turmeric, ¼ tsp black pepper
+→ 250ml raw honey (added off the heat)
 
-Simmer for 20 minutes until reduced by half. Strain. Cool. Stir in honey. Store in the fridge for up to 8 weeks.
+Simmer for about 45 minutes until reduced by half. Strain. Cool until just warm. Stir in the honey. Keep in the fridge and use within 2 weeks.
 
-One tablespoon a day when you feel something coming on. No promises, but plenty of tradition behind it.
+Never give honey to babies under 12 months. Avoid in pregnancy and breastfeeding and if you have an autoimmune condition. Speak to your GP or pharmacist first if you take any medicines or have a health condition.
 
 Full recipe at thenaturalhome.co.uk (link in bio). Free, no sign-up.
 
-#elderberry #elderberrysyrup #herbalremedies #naturalimmunity #naturalremedies #herbalism #immunesupport #winterwellness #diyherbs #elderberries #plantmedicine #naturalwellness #ukherbs #slowliving #herbalismuk
+#elderberry #elderberrysyrup #traditionalrecipes #herbalism #wintercooking #homemadesyrup #ukherbs #slowliving #herbalismuk
 
 ---
 
@@ -166,18 +167,18 @@ Full recipe at thenaturalhome.co.uk (link in bio). Free, no sign-up.
 
 Salt, grit, and frozen pavements are hard on paw pads.
 
-→ 2 tbsp beeswax pellets
-→ 1 tbsp shea butter
-→ 1 tbsp coconut oil
-→ 1 tbsp calendula-infused oil
+→ 30g shea butter
+→ 15g beeswax pellets
+→ 15ml fractionated coconut oil
+→ 5ml vitamin E oil
 
-Melt together, pour into a small tin, cool. Apply a little to paw pads before walks in cold weather. Completely lick-safe.
+Melt the beeswax, add the shea butter and coconut oil, then stir in the vitamin E off the heat. Pour into small tins and leave to set. Massage a pea-sized amount into each paw pad. Wipe off any excess and don't let them eat the balm.
 
-Fifteen minutes, makes enough for a whole season.
+Check with your vet before trying a new product on your pet.
 
 Full recipe at thenaturalhome.co.uk (link in bio). Free, no sign-up.
 
-#pawbalm #naturalpetcare #dogcare #winterdog #diydogcare #naturaldoggrooming #pawcare #doggrooming #chemicalfree #petcare #beeswax #dogowner #ukdog #naturaldog #dogwellness
+#pawbalm #naturalpetcare #dogcare #winterdog #diydogcare #pawcare #doggrooming #petcare #beeswax #dogowner #ukdog
 
 ---
 

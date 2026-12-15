@@ -320,6 +320,7 @@ nav.scrolled { padding: 16px 40px; }
   color: var(--ink);
   margin: 0;
 }
+.tip-box p + p { margin-top: 12px; }
 
 /* SHELF LIFE / NOTE BLOCK */
 .note-block {
