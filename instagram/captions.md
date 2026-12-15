@@ -8,7 +8,7 @@ Slow living, plainly written.
 
 Five practical handbooks for a calmer, more natural home: natural cleaning, beauty, kitchen, herbal remedies, and pet care. No fads, no wellness jargon. Just recipes that work, tested in a real UK kitchen.
 
-The complete series is £20 on Kindle. Or start with whichever one fits your life right now.
+The complete series is £19.95 on Kindle. Or start with whichever one fits your life right now.
 
 Link in bio → thenaturalhome.co.uk
 
@@ -18,11 +18,11 @@ Link in bio → thenaturalhome.co.uk
 
 ## 02 — The Green Clean Handbook
 
-Your cleaning cupboard is full of things you'd never knowingly choose.
+Fewer bottles under the sink, and less plastic.
 
-The Green Clean Handbook replaces every shop-bought spray with seven simple ingredients: bicarbonate of soda, white vinegar, castile soap, lemon, tea tree, lavender, and water. That's it.
+The Green Clean Handbook is 38 home-made recipes for everyday cleaning, built from a few cupboard basics like white vinegar and castile soap. It's effective for everyday cleaning and cheaper than buying lots of products. For illness in the house, it still tells you to use a proper disinfectant.
 
-38 recipes covering every room in the house. Oven cleaner, laundry powder, mould spray, glass cleaner, fabric softener. All for pence, not pounds.
+38 recipes covering every room in the house. Recipes for every room, at a fraction of the price.
 
 £3.99 on Kindle. Link in bio.
 
@@ -107,14 +107,17 @@ Full recipe at thenaturalhome.co.uk (link in bio). Free, no sign-up.
 
 ## 08 — Recipe: Four-Ingredient Lip Balm
 
-Ten minutes. Makes six tins. Lasts six months.
+Four ingredients and a bain-marie. Makes about 50ml.
 
-→ 2 tbsp beeswax pellets
-→ 2 tbsp shea butter
-→ 1 tbsp sweet almond oil
-→ ½ tsp raw honey
+→ 15ml (1 tbsp) beeswax pellets
+→ 15ml (1 tbsp) shea butter
+→ 15ml (1 tbsp) coconut oil
+→ 5ml (1 tsp) castor oil
+→ Optional: 2 drops peppermint essential oil (leave it out for children)
 
-Melt together in a bain-marie, pour into tins, done. You'll never pay £4 for a small tin of Carmex again.
+Melt the beeswax, then stir in the shea butter and coconut oil. Take it off the heat, stir in the castor oil and pour into tins or tubes. Leave for about 20 minutes to set. Keeps 6 to 12 months.
+
+Patch test first. It isn't a sunscreen.
 
 Full recipe at thenaturalhome.co.uk (link in bio). Free, no sign-up.
 
