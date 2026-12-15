@@ -1,9 +1,9 @@
 from PIL import Image, ImageDraw, ImageFont
-import os, math
+import os, math, sys
 
 # ── Paths ──────────────────────────────────────────────────────────
-FONTS = r"C:\Users\cmorr\AppData\Roaming\Claude\local-agent-mode-sessions\skills-plugin\f9f802de-99a5-4ebf-af45-894de4052532\d5054810-f542-4da0-a4d4-6f3aae4aef0e\skills\canvas-design\canvas-fonts"
-OUT   = r"C:\Users\cmorr\Downloads\Website\instagram"
+FONTS = os.environ.get("CANVAS_FONTS", os.path.expanduser("~/.local/share/fonts"))  # folder holding the fonts below
+OUT   = os.path.dirname(os.path.abspath(__file__))
 os.makedirs(OUT, exist_ok=True)
 
 def F(name): return os.path.join(FONTS, name)
@@ -65,7 +65,7 @@ def footer(draw, accent=RUST):
     cx(draw, "The Natural Home Collection", SIZE-58, fnt_b, PAPER_WARM)
     # handle bottom-right
     fnt_s = font(JURA_L, 16)
-    draw.text((SIZE-290, SIZE-30), "@thenaturalhomeuk", font=fnt_s, fill=(200,190,178))
+    draw.text((SIZE-290, SIZE-30), "@naturalhomelivinguk", font=fnt_s, fill=(200,190,178))
 
 def ornament(draw, x, y, size=28, fill=RUST):
     fnt = font(ITALIANA, size)
@@ -195,7 +195,7 @@ def rosette(draw, cx_, cy, r, accent):
     # White centre dot
     draw.ellipse([(cx_-r//2, cy-r//2), (cx_+r//2, cy+r//2)], fill=PAPER)
 
-def book_post(filename, vol_label, title_lines, hook, accent, bg_tint, illustration_fn, stats):
+def book_post(filename, vol_label, title_lines, hook, accent, bg_tint, illustration_fn, stats, stat_gap=220):
     img, draw = new_canvas(PAPER)
 
     # Accent band — top quarter
@@ -239,20 +239,20 @@ def book_post(filename, vol_label, title_lines, hook, accent, bg_tint, illustrat
 
     stat_y += 22
     for i, (num, lbl) in enumerate(stats):
-        sx = 80 + i * 220
+        sx = 80 + i * stat_gap
         draw.text((sx, stat_y), num, font=font(LORA_B, 32), fill=accent)
         bb = draw.textbbox((0,0), num, font=font(LORA_B, 32))
-        draw.text((sx, stat_y + bb[3]-bb[1] + 4), lbl.upper(),
+        draw.text((sx, stat_y + 50), lbl.upper(),
                   font=font(JURA_L, 17), fill=INK_MUTE)
 
-    price_y = stat_y + 80
+    price_y = stat_y + 92
     hline(draw, price_y, x0=80, x1=SIZE-80, fill=(210,200,185), w=1)
     draw.text((80, price_y+14), "£3.99  ·  Kindle  ·  Amazon UK",
               font=font(JURA_L, 24), fill=INK_SOFT)
 
     # Domain
-    hline(draw, SIZE-108, x0=80, x1=SIZE-80, fill=(210,200,185), w=1)
-    draw.text((80, SIZE-98), "thenaturalhome.co.uk", font=font(JURA_L, 18), fill=INK_MUTE)
+    hline(draw, SIZE-130, x0=80, x1=SIZE-80, fill=(210,200,185), w=1)
+    draw.text((80, SIZE-118), "thenaturalhome.co.uk", font=font(JURA_L, 18), fill=INK_MUTE)
 
     # Thin border
     draw.rectangle([(30, 30), (SIZE-30, SIZE-30)], outline=(210, 200, 185), width=1)
@@ -310,7 +310,7 @@ def illus_bottle(draw, cx_, cy, accent):
 
 def illus_paw(draw, cx_, cy, accent):
     draw.ellipse([(cx_-22, cy-18), (cx_+22, cy+18)], fill=accent)
-    for dx, dy in [(-18,-22),(0,-28),(18,-22),(-28,0)]:
+    for dx, dy in [(-30,-14),(-11,-31),(11,-31),(30,-14)]:
         draw.ellipse([(cx_+dx-9, cy+dy-9), (cx_+dx+9, cy+dy+9)], fill=accent)
     # Tin outline
     draw.ellipse([(cx_-48, cy-48), (cx_+48, cy+48)], outline=accent, width=1)
@@ -347,14 +347,14 @@ def post_05():
 def post_06():
     book_post("06-pet-care.png", "— Volume V —",
               ["Natural Pet", "Care at Home"],
-              "Chemical-free grooming and gentle remedies for dogs and cats.",
+              "Gentle home-made grooming and honest flea advice for dogs and cats.",
               BROWN, (235, 223, 208), illus_paw,
-              [("30", "Recipes"), ("33", "Pages")])
+              [("Dogs & cats", "Separate guidance"), ("Vet advice", "When to make the call")], stat_gap=330)
 
 # ══════════════════════════════════════════════════════════════════
 # RECIPE POSTS 7–11 — shared template
 # ══════════════════════════════════════════════════════════════════
-def recipe_post(filename, vol_tag, title, hook, ingredients, accent):
+def recipe_post(filename, vol_tag, title, hook, ingredients, accent, split=None):
     img, draw = new_canvas(PAPER)
 
     # Left accent bar
@@ -374,7 +374,7 @@ def recipe_post(filename, vol_tag, title, hook, ingredients, accent):
     # Title
     title_words = title.split()
     # Try to split into 2 lines naturally
-    mid = len(title_words) // 2
+    mid = split or len(title_words) // 2
     line1 = " ".join(title_words[:mid])
     line2 = " ".join(title_words[mid:])
     draw.text((80, 160), line1, font=font(ITALIANA, 74), fill=INK)
@@ -413,8 +413,8 @@ def recipe_post(filename, vol_tag, title, hook, ingredients, accent):
               font=font(CRIMSON_I, 22), fill=INK_MUTE)
 
     # Domain
-    hline(draw, SIZE-108, x0=80, x1=SIZE-80, fill=(210,200,185), w=1)
-    draw.text((80, SIZE-98), "thenaturalhome.co.uk", font=font(JURA_L, 18), fill=INK_MUTE)
+    hline(draw, SIZE-130, x0=80, x1=SIZE-80, fill=(210,200,185), w=1)
+    draw.text((80, SIZE-118), "thenaturalhome.co.uk", font=font(JURA_L, 18), fill=INK_MUTE)
 
     footer(draw, accent)
     img.save(os.path.join(OUT, filename))
@@ -447,10 +447,10 @@ def post_09():
 def post_10():
     recipe_post("10-recipe-elderberry.png",
                 "Free Recipe · Vol. IV  Herbal Remedies",
-                "Elderberry Immune Syrup",
-                "The £2 batch that replaces years of pharmacy runs.",
-                ["Dried elderberries", "Raw honey", "Cloves", "Fresh ginger"],
-                GOLD)
+                "Elderberry & Ginger Winter Syrup",
+                "A traditional winter recipe, not a medicine. Contains honey: never give it to babies under 12 months.",
+                ["Dried elderberries and water", "Fresh ginger", "Cinnamon stick and cloves", "Turmeric and black pepper", "Raw honey"],
+                GOLD, split=3)
 
 def post_11():
     recipe_post("11-recipe-pawbalm.png",
@@ -541,17 +541,11 @@ def post_12():
     img.save(os.path.join(OUT, "12-free-guide.png"))
     print("OK 12-free-guide.png")
 
-# ── Run all ────────────────────────────────────────────────────────
-post_01()
-post_02()
-post_03()
-post_04()
-post_05()
-post_06()
-post_07()
-post_08()
-post_09()
-post_10()
-post_11()
-post_12()
-print("All 12 posts generated.")
+# ── Run ────────────────────────────────────────────────────────────
+# python generate.py 6 10   makes only posts 6 and 10. No numbers makes all 12.
+POSTS = [post_01, post_02, post_03, post_04, post_05, post_06,
+         post_07, post_08, post_09, post_10, post_11, post_12]
+chosen = [int(n) for n in sys.argv[1:]] or range(1, 13)
+for n in chosen:
+    POSTS[n - 1]()
+print(f"{len(chosen)} posts generated.")
