@@ -65,7 +65,7 @@ def footer(draw, accent=RUST):
     cx(draw, "The Natural Home Collection", SIZE-58, fnt_b, PAPER_WARM)
     # handle bottom-right
     fnt_s = font(JURA_L, 16)
-    draw.text((SIZE-290, SIZE-30), "@naturalhomelivinguk", font=fnt_s, fill=(200,190,178))
+    draw.text((SIZE-290, SIZE-30), "@thenaturalhomeuk", font=fnt_s, fill=(200,190,178))
 
 def ornament(draw, x, y, size=28, fill=RUST):
     fnt = font(ITALIANA, size)
@@ -333,9 +333,9 @@ def post_03():
 def post_04():
     book_post("04-zero-waste.png", "— Volume III —",
               ["The Zero-Waste", "Kitchen"],
-              "Save £800 a year. Turn yesterday's peelings into tonight's stock.",
+              "Waste less, spend less. Turn yesterday's peelings into tonight's stock.",
               TEAL, (216, 232, 226), illus_jar,
-              [("30", "Recipes"), ("32", "Pages")])
+              [("30", "Recipes"), ("30-day", "Plan")])
 
 def post_05():
     book_post("05-herbal-remedies.png", "— Volume IV —",
@@ -456,8 +456,8 @@ def post_11():
     recipe_post("11-recipe-pawbalm.png",
                 "Free Recipe · Vol. V  Pet Care",
                 "Winter Paw Balm",
-                "Four ingredients. Protects paws from grit, salt & ice.",
-                ["Beeswax", "Shea butter", "Coconut oil", "Calendula oil"],
+                "Four ingredients. Use before cold-weather walks and after road salt.",
+                ["Shea butter", "Beeswax", "Fractionated coconut oil", "Vitamin E oil"],
                 BROWN)
 
 # ══════════════════════════════════════════════════════════════════

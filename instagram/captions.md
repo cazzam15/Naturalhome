@@ -46,9 +46,9 @@ No synthetic fragrances. No preservatives you can't pronounce. No £40 serums.
 
 ## 04 — The Zero-Waste Kitchen
 
-The average UK household throws away £800 worth of food every year.
+Most of us throw away more food than we realise.
 
-The Zero-Waste Kitchen is 30 recipes built from what usually gets binned: vegetable peelings, bread crusts, citrus rinds, wilting herbs, yesterday's rice. Carrot top pesto. Rind marmalade. Stock from the bits you'd normally compost. Aquafaba meringues.
+The Zero-Waste Kitchen is 30 recipes built from what usually gets binned: vegetable peelings, bread crusts, citrus rinds, wilting herbs, yesterday's rice. Carrot top pesto. Brown banana bread. Stock from the bits you'd normally bin. Fridge-clearout frittata.
 
 Less waste. Less money. Better food.
 
