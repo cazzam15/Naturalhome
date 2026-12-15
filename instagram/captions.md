@@ -122,19 +122,22 @@ Full recipe at thenaturalhome.co.uk (link in bio). Free, no sign-up.
 
 ---
 
-## 09 — Recipe: Carrot Top Pesto
+## 09 — Recipe: Carrot Top & Walnut Pesto
 
 The leafy bits everyone puts straight in the bin.
 
-→ Tops from 1 bunch of carrots
-→ 1 small garlic clove
-→ 30g parmesan
-→ 50ml olive oil
-→ Squeeze of lemon
+→ Leafy tops from 1 bunch of carrots (about 50g), washed well
+→ 50g walnuts
+→ 30g parmesan, grated
+→ 1 garlic clove
+→ Juice of ½ lemon
+→ 100–120ml olive oil, and salt
 
-Blitz. Taste. Adjust. It's punchier than basil, faintly bitter in the best possible way, and completely free if you were going to buy carrots anyway.
+Blitz the tops, walnuts, garlic and parmesan. Add the oil gradually, then the lemon and salt. Keep it in the fridge, use within 2 days, and freeze the rest in cubes.
 
-Good on pasta, toast, roasted veg, or straight off a spoon.
+Contains nuts and milk.
+
+Good on pasta, toast or roasted veg.
 
 Full recipe at thenaturalhome.co.uk (link in bio). Free, no sign-up.
 
