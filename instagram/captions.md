@@ -76,7 +76,7 @@ Every remedy is honest about what it can and can't do. No miracle claims.
 
 Your pets live in the same home. They deserve the same care.
 
-Natural Pet Care at Home is 30 recipes for gentle home-made grooming and honest natural flea control, with separate guidance for dogs and cats. Paw balm for winter grit. Oatmeal shampoo for dogs.
+Natural Pet Care at Home is 20 recipes for gentle home-made grooming and honest natural flea control, with separate guidance for dogs and cats. Paw balm for winter grit. Oatmeal shampoo for dogs.
 
 It tells you when to see your vet, and which ingredients to keep away from your pets.
 

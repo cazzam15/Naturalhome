@@ -160,7 +160,7 @@ def post_01():
 
     # Stats row
     hline(draw, 620, x0=80, x1=460, fill=(210,200,185), w=1)
-    stats = [("5", "Handbooks"), ("157", "Recipes"), ("£19.95", "Full series")]
+    stats = [("5", "Handbooks"), ("147", "Recipes"), ("£19.95", "Full series")]
     sx = 80
     for num, lbl in stats:
         draw.text((sx, 638), num, font=font(LORA_B, 36), fill=RUST)
