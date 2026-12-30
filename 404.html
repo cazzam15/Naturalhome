@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 <html lang="en-GB">
 <head>
+<script>
+/* Some links in the published books end in a stray full stop, for example /products.html. */
+(function () {
+  var fixed = location.pathname.replace(/\.html\.+$/, '.html');
+  if (fixed !== location.pathname) location.replace(fixed + location.search + location.hash);
+})();
+</script>
 <script defer src="/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
