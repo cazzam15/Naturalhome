@@ -8,7 +8,7 @@ https://thenaturalhome.co.uk sells five UK handbooks on natural cleaning, beauty
 - **Recipes come only from Caroline's handbooks**, word for word (for example *The Green Clean Handbook*, second edition, 2026). Never use a recipe, ratio or ingredient from the web or from general knowledge. Recipe text arrives through the AI Hub with the handbook text pasted in; if it isn't there, ask.
 - **Pets:** pet-care content follows the handbook's Pet Notes exactly. Never add a claim that something is safe for pets.
 - **Health and beauty:** no medical claims. Keep the handbook's own cautions next to the recipe they belong to.
-- **Affiliate links** use Amazon tag `thenaturalhome-21` with `rel="noopener sponsored"`. Book prices are Amazon's real current prices.
+- **Affiliate links** use Amazon tag `carobuilds04-21` with `rel="noopener sponsored"`. Book prices are Amazon's real current prices.
 
 ## Working on the site
 
